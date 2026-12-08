@@ -1,4 +1,4 @@
-# Dart One — Do primeiro print à lista que a chave não pode contar duas vezes
+# Dart One · volume 1
 
 <p align="center">
   <a href="../../README.md"><img src="https://img.shields.io/badge/PT-Português-009739?style=for-the-badge" alt="Português"></a>
@@ -6,57 +6,29 @@
   <a href="../../en/README.md"><img src="https://img.shields.io/badge/EN-English-6b7280?style=for-the-badge" alt="English"></a>
 </p>
 
-
 <p align="center">
-  <a href="https://www.pensarbem.com.br/dart-one">
-    <img src="../../docs/covers/dart-one.png" alt="Capa do livro Dart One Do primeiro print à lista que a chave não pode contar duas vezes, Editora Pensar Bem" width="260">
-  </a>
+  <a href="https://www.pensarbem.com.br/dart-one"><img src="../../docs/covers/dart-one.png" alt="Capa Dart One" width="220"></a>
 </p>
-
 
 <p align="center">
   [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/dart-one)
   [![Amazon](https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HPMCC33D)
 </p>
 
-Código-fonte oficial para acompanhar o livro **Dart One: Do primeiro print à lista que a chave não pode contar duas vezes**. Exemplos por capítulo, ambiente Docker e o projeto que o livro constrói. O e-book (PDF/EPUB) fica em [https://www.pensarbem.com.br/dart-one](https://www.pensarbem.com.br/dart-one).
+Dart do primeiro `print` à lista. O pacote `leste` é o projeto; cada capítulo em `capitulos/` é um passo até a chave deixar de contar duas vezes.
 
-Dart do zero até a lista em que cada criança entra uma vez. A chave inteira e a chave texto não podem contar duas refeições. Um projeto só, a merenda da Cantina Escolar Leste: o app de produção continua abaixo do Dart 3, e a pasta nova nasce na linha 3.
+## Como acompanhar o livro
 
-## Como executar
-
-Abra esta pasta no terminal. Com o Docker instalado e aberto:
+O e-book ensina; esta pasta deixa o programa rodando. Entre em `.`, construa a imagem e abra um terminal nela. Cada capítulo do livro tem uma pasta de exemplos — a versão do arquivo **naquele ponto da história**, não a versão final.
 
 ```bash
-docker build -t dart-one .
-docker run --rm -it -v "${PWD}:/projeto" dart-one bash
+cd .
+docker build -t livro .
+docker run --rm -it -v "${PWD}:/projeto" livro bash
 ```
 
-No PowerShell o volume é `"${PWD}:/projeto"`.
+No PowerShell o volume é `"${PWD}:/projeto"`. O projeto final, quando existe, é o sistema inteiro no estado do último capítulo — útil para ver o desenho completo depois de ter construído as peças.
 
-Cada capítulo do livro tem uma pasta em `capitulos/` (ou o equivalente deste volume). Entre na pasta do capítulo que está lendo e rode o arquivo. O primeiro é:
+## Com quem este livro conversa
 
-`capitulos/ (65 arquivos)`
-
-## O que tem neste volume
-
-- `capitulos/` — um arquivo por exemplo, na ordem do livro
-- `Dockerfile` — versões fixadas para repetir a saída da página
-- projeto final, quando o volume fecha um sistema (`projeto-final/`, `projeto/` ou equivalente)
-
-### Arquivos por capítulo
-
-Os exemplos deste volume estão nas pastas de projeto listadas acima.
-
-
-Se um arquivo aparece em mais de um capítulo, a pasta de cada capítulo guarda a versão daquele ponto do livro.
-
-## Comprar o livro
-
-- Página e prévia: [https://www.pensarbem.com.br/dart-one](https://www.pensarbem.com.br/dart-one)
-- Catálogo de tecnologia: [https://www.pensarbem.com.br/tecnologia](https://www.pensarbem.com.br/tecnologia)
-- Amazon: [https://www.amazon.com.br/dp/B0HPMCC33D](https://www.amazon.com.br/dp/B0HPMCC33D)
-
-Série completa: [README da série](../../README.md).
-
-Fonte: Editora Pensar Bem · https://www.pensarbem.com.br
+- **[Volume 2](../v2/)** — o app Bandeja e as lojas
