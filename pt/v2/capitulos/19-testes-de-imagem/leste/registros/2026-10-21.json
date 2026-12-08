@@ -1,0 +1,9 @@
+[
+  {"crianca": 1042, "bandejas": 1},
+  {"crianca": "1042", "bandejas": null},
+  {"crianca": " 2077", "bandejas": 1},
+  {"crianca": "3150", "bandejas": null},
+  {"crianca": 999, "bandejas": 2},
+  {"crianca": 4001, "bandejas": 0},
+  {"crianca": "1O42", "bandejas": 1}
+]

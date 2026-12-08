@@ -1,0 +1,33 @@
+name: bandeja
+description: "A fila da merenda das cantinas da rede."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  path_provider: ^2.1.6
+  leste:
+    path: ../leste
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NotoSans
+      fonts:
+        - asset: fontes/NotoSans-Regular.ttf
+        - asset: fontes/NotoSans-Bold.ttf
+          weight: 700
+    - family: NotoSansMono
+      fonts:
+        - asset: fontes/NotoSansMono-Regular.ttf

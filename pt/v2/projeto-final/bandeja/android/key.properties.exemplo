@@ -1,0 +1,4 @@
+storePassword=a senha do keystore
+keyPassword=a senha da chave
+keyAlias=envio
+storeFile=/projeto/chaves/bandeja-envio.jks
