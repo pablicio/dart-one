@@ -1,6 +1,6 @@
 # Capítulos — Dart One
 
-Uma pasta por capítulo, com os programas que o capítulo roda, inteiros.
+Uma pasta por capítulo, com os programas que o capítulo roda, completos.
 Dentro do contêiner do livro (veja o README da raiz):
 
 ```bash

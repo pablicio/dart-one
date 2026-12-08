@@ -6,6 +6,11 @@
   <a href="en/README.md"><img src="https://img.shields.io/badge/EN-English-6b7280?style=for-the-badge" alt="English"></a>
 </p>
 
+
+<p align="center">
+  <a href="pt/v1/"><img src="https://img.shields.io/badge/v1-Pacote_leste-009739?style=for-the-badge" alt="Volume 1 · Pacote leste"></a>
+  <a href="pt/v2/"><img src="https://img.shields.io/badge/v2-Bandeja-009739?style=for-the-badge" alt="Volume 2 · App Bandeja"></a>
+</p>
 <p align="center">
   <a href="https://www.pensarbem.com.br/dart-one"><img src="docs/covers/dart-one.png" alt="Capa Dart One" width="180"></a>
 </p>
@@ -13,10 +18,10 @@
 
 O volume 1 ensina Dart no pacote **leste**: a lista que a chave não pode contar duas vezes. O volume 2 leva esse pacote até as lojas — Flutter, o app **Bandeja**, o fluxo de publicação.
 
-<p align="center">
-  [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/dart-one)
-  [![Amazon](https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HPMCC33D)
-</p>
+| Volume | Código | Livro |
+|---|---|---|
+| **1 · Pacote leste** | [abrir](pt/v1/) | [prévia](https://www.pensarbem.com.br/dart-one) · [Amazon](https://www.amazon.com.br/dp/B0HPMCC33D) |
+| **2 · App Bandeja** | [abrir](pt/v2/) | [prévia](https://www.pensarbem.com.br/dart-one-v2) |
 
 ## O sistema que os dois volumes constroem
 
@@ -35,9 +40,9 @@ flowchart TB
 ```
 
 
-## Como acompanhar o livro
+## Rodar
 
-O e-book ensina; esta pasta deixa o programa rodando. Entre em `pt/v1`, construa a imagem e abra um terminal nela. Cada capítulo do livro tem uma pasta de exemplos — a versão do arquivo **naquele ponto da história**, não a versão final.
+O livro está em pensarbem.com.br. Aqui é o laboratório: o código da página, na ordem dos capítulos. Entre em `pt/v1`, monte a imagem e abra um terminal.
 
 ```bash
 cd pt/v1
@@ -45,7 +50,7 @@ docker build -t livro .
 docker run --rm -it -v "${PWD}:/projeto" livro bash
 ```
 
-No PowerShell o volume é `"${PWD}:/projeto"`. O projeto final, quando existe, é o sistema inteiro no estado do último capítulo — útil para ver o desenho completo depois de ter construído as peças.
+No PowerShell o volume fica `"${PWD}:/projeto"`. Quando tem `projeto-final/` (ou `projeto/`), é o sistema no último capítulo.
 
 
 ## Com quem este livro conversa
